@@ -18,8 +18,6 @@ This project provides a step-by-step analysis of COVID-19 data.
 - Configured display options (max columns, plot style, default figure size)  
 - Defined data folder path (`data/`)
 
-> Image: Screenshot of library imports and setup
-
 ---
 
 ## 1. Loading Datasets
@@ -39,8 +37,6 @@ This project provides a step-by-step analysis of COVID-19 data.
 - Checked column names and date ranges  
 - Checked for missing values  
 
-> Image: Preview of first rows of datasets
-
 ---
 
 ## 1.2 Initial Data Exploration
@@ -52,8 +48,12 @@ This project provides a step-by-step analysis of COVID-19 data.
 - Plotted bar chart for top 10 countries  
 - Plotted line chart of daily new cases worldwide  
 
-> Image: Bar chart of top 10 countries by confirmed cases  
+> Image: Bar chart of top 10 countries by confirmed cases
+>  <img width="989" height="590" alt="1 2" src="https://github.com/user-attachments/assets/97c927f4-10c1-4211-bccb-f62d2806c1e2" />
+
 > Image: Line chart of daily new cases worldwide
+> <img width="1277" height="557" alt="1 2 2" src="https://github.com/user-attachments/assets/d0c6c972-d330-4ea0-86e1-1a0eab0dc83e" />
+
 
 ---
 
@@ -63,14 +63,15 @@ This project provides a step-by-step analysis of COVID-19 data.
 - Extracted Iran data from `full_grouped.csv`  
 - Sorted by date to ensure chronological order  
 
-> Image: Preview of Iran data (first and last rows)
-
 ### 2.2 Compute Daily New Cases
 - Computed daily new cases by differencing cumulative `Confirmed` column  
 - Stored in a new column `NewCases`  
 - Plotted daily new cases to visually inspect waves  
 
 > Image: Line chart of daily new COVID-19 cases in Iran
+<img width="1016" height="545" alt="2 2" src="https://github.com/user-attachments/assets/515a02a9-88ff-4be3-9ed3-22adf3308d59" />
+<img width="1387" height="590" alt="2 2 2" src="https://github.com/user-attachments/assets/7a3a10dd-d05b-433b-8af0-f1e94fc76564" />
+
 
 ### 2.3 Wave Detection & Plotting
 
@@ -83,6 +84,7 @@ This project provides a step-by-step analysis of COVID-19 data.
 - Plotted daily cases, smoothed series, detected peaks, and shaded wave regions  
 
 > Image: Smoothed daily cases with peaks and wave regions
+<img width="1387" height="590" alt="2 3" src="https://github.com/user-attachments/assets/80f0440b-be69-49bb-9537-033bb0b1e675" />
 
 ### 2.4 Compute Wave Deaths & CFR
 - Built daily deaths series from cumulative `Deaths`  
@@ -91,6 +93,7 @@ This project provides a step-by-step analysis of COVID-19 data.
 - Plotted side-by-side bar charts of total cases and deaths with CFR annotations  
 
 > Image: Bar chart of total cases vs deaths per wave with CFR
+<img width="989" height="589" alt="2 4" src="https://github.com/user-attachments/assets/7ce548df-7e73-49b7-9679-84fc932264ab" />
 
 ### 2.5 Death Peak Detection & Case→Death Lag
 - Smoothed daily deaths using same 7-day window  
@@ -100,7 +103,8 @@ This project provides a step-by-step analysis of COVID-19 data.
 
 > Image: Line chart of smoothed cases (blue) and deaths (red) with peak annotations
 
----
+---<img width="1389" height="590" alt="2 5" src="https://github.com/user-attachments/assets/93ad15cc-8820-47ff-b2b1-0cefdc65d523" />
+
 
 ## Outputs
 - `iran_waves_summary.csv` : Detected wave summary for Iran  
